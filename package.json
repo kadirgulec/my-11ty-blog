@@ -31,6 +31,6 @@
     "@splidejs/splide": "^4.1.4",
     "@tailwindplus/elements": "^1.0.22",
     "alpinejs": "^3.17.3",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.6"
   }
 }
